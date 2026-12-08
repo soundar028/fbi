@@ -16,6 +16,12 @@ export const SITE = {
   address: 'Tamil Nadu, India',
 };
 
+// Credit shown in the footer's bottom bar.
+export const DEVELOPER = {
+  name: 'Ero Edge Technologies',
+  url: 'https://www.eroedgetechnologies.com',
+};
+
 export const NAV = [
   { to: '/', label: 'Home' },
   { to: '/about', label: 'About' },

@@ -494,6 +494,10 @@ a.contact-card:hover { transform: translateX(4px); border-color: var(--c); }
 .footer-contact svg { color: var(--ring-3); flex-shrink: 0; }
 .footer-bottom { border-top: 1px solid rgba(255, 255, 255, 0.08); font-size: 14px; }
 .footer-bottom .container { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 20px 0; }
+.footer-credit { background: rgba(0, 0, 0, 0.18); font-size: 13.5px; color: #93a0d6; }
+.footer-credit .container { padding: 12px 0; text-align: center; }
+.footer-credit a { color: #fff; font-weight: 600; border-bottom: 1px solid var(--ring-3); padding-bottom: 1px; transition: color 0.2s; }
+.footer-credit a:hover { color: var(--ring-3); }
 .footer-slogan { font-family: var(--font-head); font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: #fff; }
 
 /* ---------- Responsive ---------- */

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { NAV, SITE } from '../data/content.js';
+import { DEVELOPER, NAV, SITE } from '../data/content.js';
 import mark from '../assets/fbi-mark.png';
 import Icon from './Icon.jsx';
 
@@ -56,6 +56,14 @@ export default function Footer() {
         <div className="container">
           <span>© {new Date().getFullYear()} {SITE.fullName}. All rights reserved.</span>
           <span className="footer-slogan">{SITE.slogan}</span>
+        </div>
+      </div>
+      <div className="footer-credit">
+        <div className="container">
+          Developed by{' '}
+          <a href={DEVELOPER.url} target="_blank" rel="noopener noreferrer">
+            {DEVELOPER.name}
+          </a>
         </div>
       </div>
     </footer>
