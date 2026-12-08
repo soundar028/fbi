@@ -28,7 +28,7 @@ The Enrollment and Contact forms validate on the client, then open WhatsApp with
 
 ## Hosting
 Clean URLs (`/about`) need the host to serve `index.html` for every route
-(Netlify `_redirects`: `/* /index.html 200`; Vercel does this automatically for Vite).
+(Vercel: `vercel.json` is included; Netlify: `public/_redirects`; Apache/cPanel: `public/.htaccess`).
 If the host can't do that (e.g. plain cPanel without .htaccess), build with hash URLs:
 ```bash
 VITE_ROUTER=hash npm run build
